@@ -39,3 +39,4 @@ fi
 # query by atomic number
 # query by symbol
 # query by name
+# handle missing argument
